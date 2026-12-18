@@ -9,7 +9,7 @@ if (modal) {
 }
 
 const correctUname = "John Doe"
-const correctPwd = "DragonMyBalls"
+const correctPwd = "Dragon"
 
 function showModal(message) {
   if (!modal) return
